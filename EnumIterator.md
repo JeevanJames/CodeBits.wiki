@@ -18,7 +18,8 @@ foreach (DayOfWeek weekday in weekdays)
 ```
 ```cs
 var weekdays = from day in EnumIterator.For<DayOfWeek>()
-               where day != DayOfWeek.Saturday && day != DayOfWeek.Sunday;
+               where day != DayOfWeek.Saturday && day != DayOfWeek.Sunday
+               select day;
 foreach (DayOfWeek weekday in weekdays)
     Console.WriteLine(weekday);
 ```
