@@ -23,7 +23,7 @@ string iniFileContent = File.ReadAllText(@"C:\Windows\System.ini");
 IniFile ini = IniFile.Load(iniFileContent);
 ```
 
-You can also create an empty `IniFile` instance using the parameterless constructor:
+You can also create an empty `IniFile` instance using the default constructor:
 ```cs
 var ini = new IniFile();
 ```
@@ -73,7 +73,7 @@ All `IniFile` constructors and the static `Load` method have an optional paramet
 | `Encoding` | The expected character encoding of the INI data. | UTF8 |
 
 ```cs
-//Load an INI file and attempt to detect it's character encoding
+//Load an INI file and attempt to detect its character encoding
 var ini = new IniFile(@"C:\Windows\System.ini", new IniLoadSetting { DetectEncoding = true });
 
 //Load INI content with ASCII encoding
