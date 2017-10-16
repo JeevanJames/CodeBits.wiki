@@ -5,15 +5,15 @@ _NuGet Package ID: **[CodeBits.PasswordGenerator](http://nuget.org/packages/Code
 // Create a 12 characters long password, containing letters, numbers, punctuations and spaces
 string password = PasswordGenerator.Generate(12);
 // or
-string password = PasswordGenerator.Generate(12, PasswordCharacters.All);
+string password = PasswordGenerator.Generate(12, PasswordCharacters.All, null);
 
 // Create a 8 character long password, containing lower-case letters and numbers only
 string password = PasswordGenerator.Generate(8,
-    PasswordCharacters.LowercaseLetters | PasswordCharacters.Numbers);
+    PasswordCharacters.LowercaseLetters | PasswordCharacters.Numbers, null);
 
 // Create a 10 character long secure password containing alpha-numeric characters
 SecureString password = PasswordGenerator.GenerateSecure(10,
-    PasswordCharacters.AlphaNumeric);
+    PasswordCharacters.AlphaNumeric, null);
 ```
 
 ## `PasswordCharacters` enum:
