@@ -6,7 +6,7 @@ _NuGet Package ID: **[CodeBits.PasswordGenerator](http://nuget.org/packages/Code
 2. **characters**: Set of allowed characters in the password. This is an enum type. You cannot specify individual characters.
 3. **excludeCharacters**: Collection of characters that should not be allowed in the password.
 
-The class also has a corresponding set of overloads for generating a `SecureString` instance.
+The class also has a corresponding set of overloads (`GenerateSecure`) for generating a `SecureString` instance.
 
 ## Examples
 ```cs
