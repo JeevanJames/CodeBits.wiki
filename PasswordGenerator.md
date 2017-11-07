@@ -21,12 +21,11 @@ string password = PasswordGenerator.Generate(8,
 
 // Create a 10 character long password, containing letters and numbers, but excluding
 // letters 'O', 'l', 'I', 'S' and numbers 0, 1, 5
-string password = PasswordGenerator.Generate(10, PasswordCharacters.AlphaNumeric,
-    'O', 'l', 'I', 'S', '0', '1', '5');
+string password = PasswordGenerator.Generate(10, PasswordCharacters.AlphaNumeric, "OlIS015");
 
 // Create a 10 character long secure password containing alpha-numeric characters
 SecureString password = PasswordGenerator.GenerateSecure(10,
-    PasswordCharacters.AlphaNumeric, null);
+    PasswordCharacters.AlphaNumeric);
 ```
 
 ## `PasswordCharacters` enum:
