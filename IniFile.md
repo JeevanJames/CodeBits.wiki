@@ -1,3 +1,8 @@
+## *** Deprecation Notice ***
+This package has been replaced by the [IniFile.NET](https://github.com/JeevanJames/IniFile) [![NuGet Version](https://img.shields.io/nuget/v/IniFile.NET)](https://www.nuget.org/packages/IniFile.NET/) package.
+
+---
+
 [![NuGet](https://img.shields.io/nuget/v/CodeBits.IniFile)](https://www.nuget.org/packages/CodeBits.IniFile) 
 [![NuGet](https://img.shields.io/nuget/dt/CodeBits.IniFile)](https://www.nuget.org/packages/CodeBits.IniFile)
 
