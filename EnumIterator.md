@@ -1,5 +1,5 @@
-# EnumIterator
-_NuGet Package ID: **[CodeBits.EnumIterator](http://nuget.org/packages/CodeBits.EnumIterator)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator)
 
 Provides an iterator that can be used to traverse through the values of an enum type.
 

@@ -1,5 +1,5 @@
-# SaltedHash
-_NuGet Package ID: **[CodeBits.SaltedHash](http://nuget.org/packages/CodeBits.SaltedHash)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.SaltedHash)](https://www.nuget.org/packages/CodeBits.SaltedHash) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.SaltedHash)](https://www.nuget.org/packages/CodeBits.SaltedHash)
 
 The `SaltedHash` class can:
 * Compute salted hashes from an input string (typically a password)

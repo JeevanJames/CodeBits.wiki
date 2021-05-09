@@ -1,5 +1,5 @@
-# OrderedCollection\<T\>
-_NuGet Package ID: **[CodeBits.OrderedCollection](http://nuget.org/packages/CodeBits.OrderedCollection)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator)
 
 An `OrderedCollection` is a collection whose items are always sorted.
 Adding new items will always insert the item at the correct sort location, instead of simply adding it to the end of the collection.

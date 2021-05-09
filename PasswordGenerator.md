@@ -1,5 +1,5 @@
-# PasswordGenerator
-_NuGet Package ID: **[CodeBits.PasswordGenerator](http://nuget.org/packages/CodeBits.PasswordGenerator)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.PasswordGenerator)](https://www.nuget.org/packages/CodeBits.PasswordGenerator) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.PasswordGenerator)](https://www.nuget.org/packages/CodeBits.PasswordGenerator)
 
 `PasswordGenerator` is a class that contains multiple overloads of a static method called `Generate` that takes up to 3 parameters:
 1. **length**: The length of the password to generate

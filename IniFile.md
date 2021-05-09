@@ -1,5 +1,5 @@
-# IniFile
-_NuGet Package ID: **[CodeBits.IniFile](http://nuget.org/packages/CodeBits.IniFile)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.IniFile)](https://www.nuget.org/packages/CodeBits.IniFile) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.IniFile)](https://www.nuget.org/packages/CodeBits.IniFile)
 
 The `IniFile` class can open, modify and save [.INI files](http://en.wikipedia.org/wiki/Ini_file).
 

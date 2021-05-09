@@ -1,5 +1,5 @@
-# ByteArrayHelper
-_NuGet Package ID: *[CodeBits.ByteArrayHelper](http://nuget.org/packages/CodeBits.ByteArrayHelper)*_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.ByteArrayHelper)](https://www.nuget.org/packages/CodeBits.ByteArrayHelper) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.ByteArrayHelper)](https://www.nuget.org/packages/CodeBits.ByteArrayHelper)
 
 ## General methods
 | Method | Description |
