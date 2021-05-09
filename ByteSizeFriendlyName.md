@@ -1,4 +1,3 @@
-# `ByteSizeFriendlyName`
 [![NuGet](https://img.shields.io/nuget/v/CodeBits.ByteSizeFriendlyName)](https://www.nuget.org/packages/CodeBits.ByteSizeFriendlyName) 
 [![NuGet](https://img.shields.io/nuget/dt/CodeBits.ByteSizeFriendlyName)](https://www.nuget.org/packages/CodeBits.ByteSizeFriendlyName)
 
