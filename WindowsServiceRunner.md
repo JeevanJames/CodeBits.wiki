@@ -1,5 +1,5 @@
-# WindowsServiceRunner
-_NuGet Package ID: **[CodeBits.WindowsServiceRunner](http://nuget.org/packages/CodeBits.WindowsServiceRunner)**_
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.WindowsServiceRunner)](https://www.nuget.org/packages/CodeBits.WindowsServiceRunner) 
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.WindowsServiceRunner)](https://www.nuget.org/packages/CodeBits.WindowsServiceRunner)
 
 When creating a Windows Service, you'd typically want it to run as a console application during development to help with debugging and to avoid the unregistration/registration steps after each build.
 
@@ -16,11 +16,11 @@ runner.Register<MyService>();
 runner.Run();
 ```
 
-Alternatively, you could run multiple service classes:
+Alternatively, you could register multiple service classes:
 ```cs
-var runner = new WindowsServiceRunner();
-runner.Register<MyService1>();
-runner.Register<MyService2>();
+var runner = new WindowsServiceRunner()
+    .Register<MyService1>()
+    .Register<MyService2>();
 runner.Run();
 ```
 
@@ -35,6 +35,18 @@ However, the `Register` method is useful if you want to call a non-default const
 var runner = new WindowsServiceRunner();
 runner.Register<MyService>("First Param", 2, true);
 runner.Run();
+```
+
+In console mode, you can register event handlers for when each service starts, stops or throws an exception:
+```cs
+var runner = new WindowsServiceRunner(new[] { typeof(MyService1), typeof(MyService2) });
+runner.ConsoleModeStarted += (sender, args) => Debug.WriteLine("Service started: " + args.ServiceType);
+runner.ConsoleModeStopped += (sender, args) => Debug.WriteLine("Service stopped: " + args.ServiceType);
+runner.ConsoleModeException += (sender, args) =>
+{
+    Debug.WriteLine("Error occured in service: " + args.ServiceType);
+    Debug.WriteLine(args.Exception);
+}
 ```
 
 If all you want to do is start one or more services using their default constructors and not have any other customization like assigning event handlers, you could use the static `Run` method on the class:
