@@ -5,8 +5,11 @@ An `OrderedCollection` is a collection whose items are always sorted.
 Adding new items will always insert the item at the correct sort location, instead of simply adding it to the end of the collection.
 
 Ordered collections have the following properties to determine their behavior:
-* **`AllowDuplicates (bool)`**: Specifies whether to allow duplicate values to be inserted. Default: `false`.
-* **`ReverseOrder (bool)`**: Specifies whether to sort the collection in reverse order. Default: `false`.
+
+Property | Type | Default | Description
+---------|------|---------|------------
+**`AllowDuplicates`** | `bool` | `false` | Specifies whether to allow duplicate values to be inserted.
+**`ReverseOrder`** | `bool` | `false` | Specifies whether to sort the collection in reverse order.
 
 The following rules govern the sorting logic of the collection:
 1. You can pass an `IComparer<T>` instance in a constructor, and this will used to compare items while sorting.
