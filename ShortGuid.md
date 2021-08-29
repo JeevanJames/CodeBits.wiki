@@ -3,6 +3,14 @@
 
 Provides a shorter, URL-friendly and more readable globally unique identifier (GUID). Short GUIDs are based on GUIDs, but are base-64 encoded and stripped of URL-unsafe characters. They are always 22 character in length. They can contain upper-case and lower-case characters, underscores and hyphens.
 
+Some examples of short GUIDs:
+```
+OSt75kKga0KPsHXNG0zVOw
+STVUhVGZ8k-LEKO8AHRQtg
+Nik5UuodyUawej_BUENQNw
+4xcB0na1oE6h5xYhF5mr-A
+```
+
 Short GUIDs are created from a GUID, either through implicit conversion or through their constructor:
 ```cs
 // Implicit conversion. Cannot use `var` to declare the variable.
