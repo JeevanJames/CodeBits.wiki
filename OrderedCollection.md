@@ -8,7 +8,7 @@ Ordered collections have the following properties to determine their behavior:
 
 Property | Type | Default | Description
 ---------|------|---------|------------
-**`AllowDuplicates`** | `bool` | `false` | Specifies whether to allow duplicate values to be inserted.
+**`AllowDuplicates`** | `bool` | `false` | Specifies whether to allow duplicate values to be inserted.<br>Deciding whether two items are duplicates is governed by the comparison logic described below.
 **`ReverseOrder`** | `bool` | `false` | Specifies whether to sort the collection in reverse order.
 
 The following rules govern the sorting logic of the collection:
