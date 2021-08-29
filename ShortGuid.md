@@ -1,5 +1,7 @@
-[![NuGet](https://img.shields.io/nuget/v/CodeBits.ShortGuid)](https://www.nuget.org/packages/CodeBits.ShortGuid) 
+[![NuGet](https://img.shields.io/nuget/v/CodeBits.ShortGuid)](https://www.nuget.org/packages/CodeBits.ShortGuid)
 [![NuGet](https://img.shields.io/nuget/dt/CodeBits.ShortGuid)](https://www.nuget.org/packages/CodeBits.ShortGuid)
+![.NET Support](https://img.shields.io/badge/.NET-NET%20Standard%202.1-orange)
+![C# Support](https://img.shields.io/badge/C%23-8.0%2B-orange)
 
 Provides a shorter, URL-friendly and more readable globally unique identifier (GUID). Short GUIDs are based on GUIDs, but are base-64 encoded and stripped of URL-unsafe characters. They are always 22 character in length. They can contain upper-case and lower-case characters, underscores and hyphens.
 

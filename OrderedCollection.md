@@ -1,5 +1,7 @@
 [![NuGet](https://img.shields.io/nuget/v/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator) 
-[![NuGet](https://img.shields.io/nuget/dt/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator) ![.NET Support](https://img.shields.io/badge/.NET-Framework%203.5,%20NET%20Standard%202.0-orange) ![C# Support](https://img.shields.io/badge/C%23-4.0%2B-orange)
+[![NuGet](https://img.shields.io/nuget/dt/CodeBits.EnumIterator)](https://www.nuget.org/packages/CodeBits.EnumIterator) 
+![.NET Support](https://img.shields.io/badge/.NET-Framework%203.5,%20NET%20Standard%202.0-orange) 
+![C# Support](https://img.shields.io/badge/C%23-4.0%2B-orange)
 
 An `OrderedCollection` is a collection whose items are always sorted.
 Adding new items will always insert the item at the correct sort location, instead of simply adding it to the end of the collection.
